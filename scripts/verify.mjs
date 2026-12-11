@@ -1,8 +1,9 @@
 // Playwright verification suite for the production build.
 // Usage: npm run build && npm run preview & ; npm run verify [base-url]
-// Imports Playwright from the engine repo (../engine/node_modules) —
+// Imports Playwright from the engine repo's node_modules via a path
+// relative to this file (sibling checkout: <parent>/engine) —
 // this repo does not declare it as a dependency.
-import { chromium } from 'file:///Users/mulgogi/src/konneal/engine/node_modules/playwright/index.mjs'
+import { chromium } from '../../engine/node_modules/playwright/index.mjs'
 
 const base = process.argv[2] || 'http://localhost:4322'
 const routes = [
