@@ -1,0 +1,35 @@
+---
+import BaseLayout from '~/layouts/BaseLayout.astro'
+import SectionHead from '~/components/SectionHead.astro'
+---
+
+<BaseLayout
+  title="Privacy Policy"
+  description="Privacy policy for www.konneal.org. This site does not use tracking or advertising cookies and does not sell personal data."
+>
+  <section class="border-b border-rule">
+    <div class="mx-auto max-w-6xl px-5 pb-12 pt-14 sm:px-8 sm:pt-16">
+      <h1 class="mt-4 max-w-3xl font-sans text-[2.1rem] font-semibold leading-[1.1] tracking-[-0.01em] sm:text-[2.7rem]">
+        Privacy Policy
+      </h1>
+      <p class="mt-5 max-w-2xl text-[1.02rem] leading-relaxed text-ink-soft">
+        This website is operated by Ribose. This site does not use tracking or advertising cookies and does not
+        sell personal data.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="mx-auto max-w-6xl px-5 py-14 sm:px-8">
+      <SectionHead title="The Ribose privacy policy" />
+      <p class="mt-6 max-w-2xl text-[0.95rem] leading-relaxed text-ink-soft">
+        Ribose's privacy policy, which applies to this website, is available at
+        <a
+          href="https://www.ribose.com/privacy"
+          class="text-blue underline decoration-rule underline-offset-4 hover:decoration-keyline"
+          >https://www.ribose.com/privacy</a
+        >.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

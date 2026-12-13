@@ -1,0 +1,34 @@
+---
+import BaseLayout from '~/layouts/BaseLayout.astro'
+import SectionHead from '~/components/SectionHead.astro'
+---
+
+<BaseLayout
+  title="Terms of Service"
+  description="Terms of service for www.konneal.org. Use of this website is governed by the Ribose Terms of Service."
+>
+  <section class="border-b border-rule">
+    <div class="mx-auto max-w-6xl px-5 pb-12 pt-14 sm:px-8 sm:pt-16">
+      <h1 class="mt-4 max-w-3xl font-sans text-[2.1rem] font-semibold leading-[1.1] tracking-[-0.01em] sm:text-[2.7rem]">
+        Terms of Service
+      </h1>
+      <p class="mt-5 max-w-2xl text-[1.02rem] leading-relaxed text-ink-soft">
+        Your use of this website is governed by the Ribose Terms of Service, available at
+        <a
+          href="https://www.ribose.com/tos"
+          class="text-blue underline decoration-rule underline-offset-4 hover:decoration-keyline"
+          >https://www.ribose.com/tos</a
+        >.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="mx-auto max-w-6xl px-5 py-14 sm:px-8">
+      <SectionHead title="Site content" />
+      <p class="mt-6 max-w-2xl text-[0.95rem] leading-relaxed text-ink-soft">
+        Site content is made available under the license stated in the site footer and in the project repository.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
