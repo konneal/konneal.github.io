@@ -1,0 +1,73 @@
+---
+import BaseLayout from '~/layouts/BaseLayout.astro'
+import SectionHead from '~/components/SectionHead.astro'
+import { SITE } from '~/data/site'
+---
+
+<BaseLayout title="Privacy" description="Privacy policy for www.konneal.org, operated by Ribose Inc.">
+  <section class="border-b border-rule">
+    <div class="mx-auto max-w-6xl px-5 pb-12 pt-14 sm:px-8 sm:pt-16">
+      <h1 class="mt-4 max-w-3xl font-sans text-[2.1rem] font-semibold leading-[1.1] tracking-[-0.01em] sm:text-[2.7rem]">
+        Privacy policy
+      </h1>
+      <p class="mt-5 max-w-2xl text-[1.02rem] leading-relaxed text-ink-soft">
+        This site is an informational publication for Konneal, operated by Ribose Inc. It is served as static files
+        and collects no personal data.
+      </p>
+    </div>
+  </section>
+
+  <section class="border-b border-rule">
+    <div class="mx-auto max-w-6xl px-5 py-14 sm:px-8">
+      <SectionHead title="Information on this site" />
+      <div class="mt-8 max-w-3xl space-y-4 text-[0.95rem] leading-relaxed text-ink-soft">
+        <p>
+          www.konneal.org uses no analytics trackers, advertising cookies, or user accounts.
+        </p>
+        <p>
+          The theme toggle stores your light or dark display preference in your browser’s
+          <code class="font-mono text-[0.85em]">localStorage</code> under the key
+          <code class="font-mono text-[0.85em]">konneal-theme</code>. This value remains on your device and is never
+          transmitted to any server.
+        </p>
+        <p>
+          The interactive demonstrations on the Use cases page run entirely in your browser and send no queries or
+          inputs to any external service.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="border-b border-rule">
+    <div class="mx-auto max-w-6xl px-5 py-14 sm:px-8">
+      <SectionHead title="Hosting and server logs" />
+      <div class="mt-8 max-w-3xl space-y-4 text-[0.95rem] leading-relaxed text-ink-soft">
+        <p>
+          This site is hosted on GitHub Pages. Standard HTTP request metadata such as IP address, user agent, and
+          requested path may be processed by GitHub as part of serving static pages.
+        </p>
+        <p>
+          Links to external sites, including ai.oimlsmart.org, www.ribose.com, and github.com, are governed by the
+          privacy policies of those respective services.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="mx-auto max-w-6xl px-5 py-14 sm:px-8">
+      <SectionHead title="Contact" />
+      <div class="mt-8 max-w-3xl space-y-4 text-[0.95rem] leading-relaxed text-ink-soft">
+        <p>
+          Questions about this privacy policy may be directed to
+          <a
+            href={SITE.company.url}
+            class="text-blue underline decoration-rule underline-offset-4 hover:decoration-keyline"
+            rel="noopener"
+            >{SITE.company.name}</a
+          >.
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
