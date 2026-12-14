@@ -8,6 +8,7 @@
     "build": "astro build && newsmlg2 emit --config spoke.yaml",
     "preview": "astro preview",
     "check": "astro check",
+    "check:conformance": "node scripts/site-conformance-check.mjs",
     "verify": "node scripts/verify.mjs",
     "astro": "astro"
   },

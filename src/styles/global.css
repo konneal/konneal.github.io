@@ -1,5 +1,7 @@
 @import 'tailwindcss';
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --color-paper: #f6f7f9;
   --color-surface: #ffffff;
@@ -22,6 +24,36 @@
 
 :root {
   --shear: -19.75deg;
+}
+
+html.dark {
+  color-scheme: dark;
+  --color-paper: #0c142c;
+  --color-surface: #141e3f;
+  --color-ink: #e8edf2;
+  --color-ink-soft: #c1cad3;
+  --color-ink-faint: #8b9bb0;
+  --color-rule: #24325c;
+  --color-blue: #6aa3de;
+  --color-keyline: #7ab3ea;
+}
+
+html.dark .bg-blue {
+  background-color: #253d91;
+  border-color: #447cbf;
+}
+
+html.dark .cite-chip {
+  background: #1b2852;
+}
+
+html.dark .asset-tag.baseline {
+  background: #253d91;
+  color: #fff;
+}
+
+html.dark .asset-tag.additive {
+  background: var(--color-surface);
 }
 
 html {
